@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "tldhunt"
+type: software
+authors:
+  - alias: "SilvunDev"
+version: 0.1.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/SilvunDev/tldhunt"
+url: "https://github.com/SilvunDev/tldhunt"
+abstract: "Command-line tool that scans a name across every TLD and ICANN public suffix, checking DNS, RDAP/WHOIS and HTTP redirects."
+keywords:
+  - domain
+  - tld
+  - rdap
+  - whois
+  - dns
